@@ -8,8 +8,8 @@ My Wayland setup on **Fedora Workstation 44**, built around **Hyprland 0.57.2** 
 
 - **OS:** Fedora Workstation 44
 - **Compositor:** Hyprland (`0.57.2` with Lua API)
-- **Bar:** Waybar
-- **Launcher:** Rofi / Wofi
+- **Bar:** Wayle
+- **Launcher:** Wofi
 - **Terminal:** Kitty (with Fish shell)
 - **Wallpaper:** swww
 - **Notifications:** dunst
